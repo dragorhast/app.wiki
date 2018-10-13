@@ -1,5 +1,6 @@
-- https://cruip.com/
-- https://undraw.co/illustrations
-- https://unsplash.com/
+- https://cruip.com/ 
+- https://undraw.co/illustrations  - nicr illustrations
+- https://unsplash.com/  - splash pages for startups
 - https://outlane.co/now/freebie-servers-illustrations-set/
 - https://fontawesome.com/
+- https://whimsical.co/  - sexy wireframing software
