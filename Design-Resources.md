@@ -1,6 +1,6 @@
 - https://nativebase.io/nativebase-customizer  - Customise the theme for react-native
-- https://cruip.com/ 
-- https://undraw.co/illustrations  - nice illustrations
+- https://cruip.com/  - landing pages for startups
+- https://undraw.co/illustrations  - free images
 - https://unsplash.com/  - splash pages for startups
 - https://outlane.co/now/freebie-servers-illustrations-set/
 - https://fontawesome.com/
