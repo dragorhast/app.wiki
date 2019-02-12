@@ -7,3 +7,6 @@
 - https://whimsical.co/  - sexy wireframing software
 - https://9elements.com/io/css-border-radius/ - CSS borders!
 - https://hackerthemes.com/bootstrap-themes/pleasant/  - bootstrap themes
+- https://www.producthunt.com/posts/unicons   - Somme more icons
+- https://www.producthunt.com/posts/startup-stash   - list of startup tools
+
